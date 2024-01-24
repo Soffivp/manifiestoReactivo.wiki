@@ -1,5 +1,5 @@
 # Patrón Observer<br>
-![](https://github.com/Soffivp/manifiestoReactivo/blob/main/imagenes/observer-comic-1-es.png)
+![](https://github.com/Soffivp/manifiestoReactivo/blob/main/imagenes/observer-comic-1-es.png)<br>
 Observer es un patrón de diseño de comportamiento que te permite definir un mecanismo de suscripción para notificar a varios objetos sobre cualquier evento que le suceda al objeto que están observando, los actores que intervienen en la operacion son las siguientes.<br>
 * Subject: es la interfaz/clase abstracta del objeto que observaremos. Este objeto tiene métodos para suscribirnos a sus cambios y desuscribirnos, además de un método para notificar a todos los observadores.<br>
 * Observer: es la interfaz del observador, solo tiene un método para avisarle de que se han producido cambios en el Subject (clase observada).<br>
